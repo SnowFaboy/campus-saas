@@ -1,6 +1,6 @@
 # CampusOps · 校园服务管理后台 Demo
 
-面向学校及机构客户的 SaaS 管理平台 Demo，对齐「前端实习生」岗位 JD 中提到的技术栈与业务场景：管理后台、预约流程、用户管理、数据看板、列表筛选、表单流程，并覆盖空状态、加载状态、错误状态等细节。
+面向学校及机构客户的 SaaS 管理平台 Demo，技术栈与业务场景：管理后台、预约流程、用户管理、数据看板、列表筛选、表单流程，并覆盖空状态、加载状态、错误状态等细节。
 
 ## 技术栈
 
@@ -31,25 +31,9 @@ npm run dev
 
 打开 http://localhost:3000
 
-## 部署到 Vercel（免费，几分钟搞定）
-
-1. 在 GitHub 新建一个仓库（例如 `campus-saas-demo`），把这个项目文件夹的内容推上去：
-   ```bash
-   git init
-   git add .
-   git commit -m "init: campus saas demo"
-   git branch -M main
-   git remote add origin https://github.com/你的用户名/campus-saas-demo.git
-   git push -u origin main
-   ```
-2. 打开 https://vercel.com ，用 GitHub 账号登录
-3. 点击 "Add New Project"，选择刚才推上去的仓库
-4. 其他配置保持默认（Vercel 会自动识别 Next.js 项目），点击 Deploy
-5. 部署完成后会得到一个形如 `https://campus-saas-demo-xxx.vercel.app` 的线上链接，这个链接就可以放进简历和投递材料里
-
 ## 后续可以继续完善的方向（如果想让项目更扎实）
 
-- 接入真实数据库（如 Prisma + PostgreSQL，和 JD 里提到的技术栈一致）
+- 接入真实数据库（如 Prisma + PostgreSQL）
 - 加上登录鉴权（NextAuth/Auth.js）
 - 把 mock 数据换成真实 REST API 请求
 - 补充弹窗（Modal）交互，比如点击预约行查看详情
