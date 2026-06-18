@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #f4f6fa;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c9d2e3 transparent;
+}
+
+@layer utilities {
+  .focus-ring {
+    @apply outline-none ring-2 ring-amber-400 ring-offset-2 ring-offset-white;
+  }
+}
